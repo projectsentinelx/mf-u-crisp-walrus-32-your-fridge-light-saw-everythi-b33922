@@ -3,7 +3,7 @@ import os
 import sys
 
 def main():
-    line = "Cold pepperoni pizza — 'preventing morning heartburn' — roommate Dave gets blamed, but the light watched me fold the crust like a taco."
+    line = "Cold lasagna corner — 'the cheese pull is worth it, Mike' — Mike gets blamed, but the light knows the fork remembers what the mouth forgets."
     output_dir = "/output"
     try:
         os.makedirs(output_dir, exist_ok=True)
